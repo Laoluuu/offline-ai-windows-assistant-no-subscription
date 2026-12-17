@@ -859,15 +859,19 @@ main {
 
 .ps-feature-list li {
     position: relative;
-    padding-left: 16px;
+    padding-left: 20px;
 }
 
 .ps-feature-list li::before {
-    content: "▪";
+    content: "";
     position: absolute;
     left: 0;
-    top: 0;
-    color: #cfa24e;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M6 1L11 6L6 11L1 6L6 1Z' stroke='%23cfa24e' stroke-width='1.1' opacity='0.85'/%3E%3Ccircle cx='6' cy='6' r='1.6' fill='%23cfa24e'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
 }
 
 .ps-feature-list strong {
