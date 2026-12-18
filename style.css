@@ -62,8 +62,8 @@ header {
 }
 
 .header-logo-img {
-    height: 65px;
-    min-height: 65px;
+    height: 250px;
+    min-height: 250px;
     width: auto;
     flex-shrink: 0;
     display: block;
